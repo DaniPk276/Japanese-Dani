@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#080b13"><meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Ninja Quest">
+<link rel="manifest" href="./manifest.webmanifest"><link rel="apple-touch-icon" href="./apple-touch-icon.png">
+<link rel="icon" href="./icon-192.png"><link rel="stylesheet" href="./styles.css">
+<title>Ninja Quest of Japanese</title>
+</head>
+<body>
+<div class="ambient"></div><div id="app">
+<header class="topbar"><div><span class="brand">NINJA QUEST</span><h1 id="pageTitle">Camino</h1></div><div class="top-actions"><span id="xpBadge">0 XP</span><button id="themeBtn">◐</button></div></header>
+<main>
+<section id="path" class="view active">
+  <article class="hero-mini panel">
+    <div><span class="eyebrow">OF JAPANESE</span><h2 id="welcomeTitle">Tu camino ninja</h2><p>Aprende, practica, completa y repite cada unidad todas las veces que quieras.</p></div>
+    <img src="./avatar-ninja.png" alt="Ninja musculoso">
+  </article>
+  <article class="panel ninja-status"><div><span>Tu ninja</span><h3 id="ninjaRank">Novato</h3><div class="progress"><i id="muscleBar"></i></div><small id="ninjaNext">Sigue entrenando</small></div><div class="ninja-level"><b id="ninjaLevel">1</b><span>Nivel</span></div></article>
+  <div class="path-toolbar"><div><span>Nivel del camino</span><select id="pathLevel"><option>A1</option><option>A2</option><option>B1</option><option>B2</option></select></div><button id="globalReviewBtn">Repasar lo visto</button></div>
+  <div id="coursePath" class="course-path"></div>
+</section>
+
+<section id="unitIntro" class="view">
+  <button class="back-btn" data-back="path">← Camino</button>
+  <article class="panel unit-intro"><span id="unitLevel">A1</span><div id="unitIcon" class="unit-icon">🌅</div><h2 id="unitTitle"></h2><p id="unitDescription"></p><div class="unit-summary"><span><b id="unitSeen">0</b> vistas</span><span><b id="unitMastered">0</b> dominadas</span><span><b id="unitRuns">0</b> repeticiones</span></div><button id="startUnitBtn" class="primary full">Aprender 10 fichas</button><button id="repeatUnitBtn" class="secondary full">Repetir unidad</button></article>
+</section>
+
+<section id="study" class="view">
+  <div class="session-head"><button data-back="unitIntro">Cerrar</button><span id="studyCount">1/10</span><button id="studyAudio">Escuchar</button></div>
+  <div class="progress"><i id="studyBar"></i></div>
+  <article class="panel study-card"><span id="studyTag">A1 · Primeros pasos</span><h2 id="studyJP"></h2><p id="studyKana"></p><p id="studyRomaji"></p><div id="studyES"></div><p id="studyNote"></p></article>
+  <button id="studyNext" class="primary full">Siguiente</button>
+</section>
+
+<section id="practice" class="view">
+  <div class="session-head"><button id="exitPractice">Cerrar</button><span id="sessionCounter">1/10</span><button id="hintBtn">Pista</button></div>
+  <div class="progress"><i id="sessionBar"></i></div>
+  <article class="panel question-card"><div class="meta"><span id="questionLevel">A1</span><span id="questionCategory"></span></div><p id="instruction"></p><h2 id="promptText"></h2><div id="hintBox" class="hint hidden"></div><textarea id="answerInput" rows="3" placeholder="Escribe aquí…"></textarea><div id="feedback" class="feedback hidden"><div id="resultBadge"></div><div class="answer-block"><span>Respuesta recomendada</span><strong id="correctAnswer"></strong><small id="answerReading"></small></div><p id="feedbackNote"></p></div></article>
+  <button id="checkBtn" class="primary full">Comprobar</button>
+  <div id="reviewBtns" class="review-grid hidden"><button data-grade="again">Repetir</button><button data-grade="hard">Difícil</button><button data-grade="good">Bien</button><button data-grade="easy">Fácil</button></div>
+</section>
+
+<section id="reviewHub" class="view">
+  <button class="back-btn" data-back="path">← Camino</button>
+  <article class="panel review-hero"><span>Repaso global</span><h2>Solo lo que ya has visto</h2><p>Practica únicamente palabras y frases que ya aparecieron en tus fichas o unidades completadas.</p><div class="unit-summary"><span><b id="seenTotal">0</b> vistas</span><span><b id="dueTotal">0</b> pendientes</span><span><b id="masteredTotal">0</b> dominadas</span></div></article>
+  <div class="review-actions"><button id="reviewWordsBtn" class="panel"><b>Palabras</b><span>Solo vocabulario visto</span></button><button id="reviewPhrasesBtn" class="panel"><b>Frases</b><span>Solo frases vistas</span></button><button id="reviewMixedBtn" class="panel"><b>Mixto</b><span>Todo lo aprendido</span></button><button id="reviewErrorsBtn" class="panel"><b>Errores</b><span>Lo que más cuesta</span></button></div>
+</section>
+
+<section id="learn" class="view"><div class="heading"><h2>Microlecciones</h2><select id="lessonLevelFilter"><option>A1</option><option>A2</option><option>B1</option><option>B2</option></select></div><div id="lessonList" class="lesson-list"></div></section>
+<section id="lessonDetail" class="view"><button class="back-btn" data-back="learn">← Lecciones</button><article class="panel lesson-detail"><span id="lessonBadge"></span><h2 id="lessonTitle"></h2><p id="lessonSummary"></p><div id="lessonPoints"></div><div id="lessonExamples"></div><div id="lessonTip"></div></article></section>
+
+<section id="library" class="view">
+  <input id="search" placeholder="Buscar palabra, frase, rōmaji o traducción">
+  <div class="library-toolbar"><select id="libraryLevel"><option>A1</option><option>A2</option><option>B1</option><option>B2</option></select><select id="libraryType"><option value="all">Todo</option><option value="word">Palabras</option><option value="phrase">Frases</option><option value="seen">Solo visto</option></select></div>
+  <div id="filters" class="filters"></div><div id="libraryList"></div>
+</section>
+
+<section id="cardDetail" class="view">
+  <button class="back-btn" data-back="library">← Biblioteca</button>
+  <article class="panel card-detail"><span id="detailMeta"></span><h2 id="detailJP"></h2><p id="detailKana"></p><p id="detailRomaji"></p><div id="detailES"></div><p id="detailNote"></p><button id="detailAudio" class="secondary full">▶ Escuchar</button><button id="detailPractice" class="primary full">Practicar esta ficha</button></article>
+</section>
+
+<section id="progressView" class="view"><article class="panel progress-hero"><span>Experiencia total</span><h2 id="totalXP">0 XP</h2><div class="progress"><i id="xpProgress"></i></div></article><div id="levelProgressList" class="level-progress-list"></div><div id="achievementGrid" class="achievement-grid"></div></section>
+<section id="settings" class="view"><article class="panel settings-card"><label>Tolerancia<select id="toleranceSelect"><option value="generous">Flexible</option><option value="normal">Normal</option><option value="strict">Estricta</option></select></label><label class="toggle">Aceptar significado español<input id="flexibleAnswerToggle" type="checkbox"></label><label class="toggle">Animaciones<input id="animationToggle" type="checkbox"></label><button id="resetBtn" class="danger">Borrar progreso</button><div class="credits"><b>NINJA QUEST OF JAPANESE</b><p>Made with ❤️ by Dani Pk</p><small>Diseñado y desarrollado por Dani Pk</small></div></article></section>
+</main>
+<nav><button data-view="path" class="active">道<span>Camino</span></button><button data-view="reviewHub">復<span>Repasar</span></button><button data-view="learn">本<span>Lecciones</span></button><button data-view="library">語<span>Biblioteca</span></button><button data-view="progressView">🏆<span>Progreso</span></button><button data-view="settings">⚙<span>Ajustes</span></button></nav>
+</div><div id="toast"></div><div id="confetti"></div><script src="./app.js" defer></script></body></html>

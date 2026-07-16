@@ -1,0 +1,613 @@
+[
+  {
+    "id": "g-001",
+    "level": "N5",
+    "title": "La partícula は",
+    "subtitle": "Presentar el tema",
+    "summary": "は marca el tema de la frase. Se escribe は, pero aquí se pronuncia «wa».",
+    "points": [
+      "A は B です = A es B.",
+      "No siempre equivale al sujeto; presenta de qué estamos hablando.",
+      "Puede contrastar: 私は学生です = Yo, por mi parte, soy estudiante."
+    ],
+    "examples": [
+      {
+        "jp": "私はダニです。",
+        "kana": "わたしはだにです。",
+        "romaji": "watashi wa Dani desu.",
+        "es": "Soy Dani."
+      },
+      {
+        "jp": "今日は暑いです。",
+        "kana": "きょうはあついです。",
+        "romaji": "kyou wa atsui desu.",
+        "es": "Hoy hace calor."
+      }
+    ],
+    "tip": "Piensa en は como «en cuanto a…».",
+    "courseLevel": "A1"
+  },
+  {
+    "id": "g-002",
+    "level": "N5",
+    "title": "La partícula を",
+    "subtitle": "Marcar el objeto directo",
+    "summary": "を indica qué recibe directamente la acción del verbo.",
+    "points": [
+      "Se pronuncia normalmente «o».",
+      "Va después del objeto.",
+      "Objeto + を + verbo."
+    ],
+    "examples": [
+      {
+        "jp": "水を飲みます。",
+        "kana": "みずをのみます。",
+        "romaji": "mizu o nomimasu.",
+        "es": "Bebo agua."
+      },
+      {
+        "jp": "アニメを見ます。",
+        "kana": "あにめをみます。",
+        "romaji": "anime o mimasu.",
+        "es": "Veo anime."
+      }
+    ],
+    "tip": "Localiza qué cosa recibe la acción.",
+    "courseLevel": "A1"
+  },
+  {
+    "id": "g-003",
+    "level": "N5",
+    "title": "です y ます",
+    "subtitle": "Hablar de forma educada",
+    "summary": "です y ます hacen que la frase suene educada y segura para principiantes.",
+    "points": [
+      "です acompaña nombres y adjetivos.",
+      "ます aparece al final de los verbos.",
+      "Son ideales para hablar con desconocidos."
+    ],
+    "examples": [
+      {
+        "jp": "学生です。",
+        "kana": "がくせいです。",
+        "romaji": "gakusei desu.",
+        "es": "Soy estudiante."
+      },
+      {
+        "jp": "日本語を勉強します。",
+        "kana": "にほんごをべんきょうします。",
+        "romaji": "nihongo o benkyou shimasu.",
+        "es": "Estudio japonés."
+      }
+    ],
+    "tip": "Al principio, usa です/ます para ir sobre seguro.",
+    "courseLevel": "A1"
+  },
+  {
+    "id": "g-004",
+    "level": "N5",
+    "title": "La partícula に",
+    "subtitle": "Destino, hora y existencia",
+    "summary": "に marca destino, momento concreto o lugar donde existe algo/alguien.",
+    "points": [
+      "Destino: 東京に行く.",
+      "Hora: 七時に起きる.",
+      "Existencia: 部屋に猫がいる."
+    ],
+    "examples": [
+      {
+        "jp": "学校に行きます。",
+        "kana": "がっこうにいきます。",
+        "romaji": "gakkou ni ikimasu.",
+        "es": "Voy a la escuela."
+      },
+      {
+        "jp": "七時に起きます。",
+        "kana": "しちじにおきます。",
+        "romaji": "shichiji ni okimasu.",
+        "es": "Me levanto a las siete."
+      }
+    ],
+    "tip": "に suele apuntar a un punto concreto.",
+    "courseLevel": "A1"
+  },
+  {
+    "id": "g-005",
+    "level": "N5",
+    "title": "La partícula で",
+    "subtitle": "Lugar de acción y medio",
+    "summary": "で marca dónde ocurre una acción o con qué medio se realiza.",
+    "points": [
+      "Lugar: ジムで運動する.",
+      "Medio: 電車で行く.",
+      "Idioma: 日本語で話す."
+    ],
+    "examples": [
+      {
+        "jp": "家でゲームをします。",
+        "kana": "いえでげーむをします。",
+        "romaji": "ie de geemu o shimasu.",
+        "es": "Juego en casa."
+      },
+      {
+        "jp": "電車で行きます。",
+        "kana": "でんしゃでいきます。",
+        "romaji": "densha de ikimasu.",
+        "es": "Voy en tren."
+      }
+    ],
+    "tip": "Si hay una acción ocurriendo en un lugar, piensa en で.",
+    "courseLevel": "A1"
+  },
+  {
+    "id": "g-006",
+    "level": "N5",
+    "title": "Adjetivos い",
+    "subtitle": "Negativo y pasado",
+    "summary": "Los adjetivos い cambian su terminación para negar o hablar en pasado.",
+    "points": [
+      "Negativo: い → くない.",
+      "Pasado: い → かった.",
+      "Pasado negativo: くなかった."
+    ],
+    "examples": [
+      {
+        "jp": "今日は暑くない。",
+        "kana": "きょうはあつくない。",
+        "romaji": "kyou wa atsukunai.",
+        "es": "Hoy no hace calor."
+      },
+      {
+        "jp": "昨日は楽しかった。",
+        "kana": "きのうはたのしかった。",
+        "romaji": "kinou wa tanoshikatta.",
+        "es": "Ayer fue divertido."
+      }
+    ],
+    "tip": "Quita la い final y añade la terminación.",
+    "courseLevel": "A2"
+  },
+  {
+    "id": "g-007",
+    "level": "N5",
+    "title": "Adjetivos な",
+    "subtitle": "Cómo unirlos a nombres",
+    "summary": "Los adjetivos な usan な delante de un sustantivo.",
+    "points": [
+      "静かな部屋 = una habitación tranquila.",
+      "En final de frase: 部屋は静かです.",
+      "Negativo: 静かではない."
+    ],
+    "examples": [
+      {
+        "jp": "静かな場所が好きです。",
+        "kana": "しずかなばしょがすきです。",
+        "romaji": "shizuka na basho ga suki desu.",
+        "es": "Me gustan los lugares tranquilos."
+      }
+    ],
+    "tip": "Si va delante de un nombre, añade な.",
+    "courseLevel": "A2"
+  },
+  {
+    "id": "g-008",
+    "level": "N5",
+    "title": "Forma たい",
+    "subtitle": "Decir lo que quieres hacer",
+    "summary": "La forma たい expresa deseo: «quiero hacer».",
+    "points": [
+      "食べる → 食べたい.",
+      "行く → 行きたい.",
+      "Se comporta como un adjetivo い."
+    ],
+    "examples": [
+      {
+        "jp": "日本に行きたい。",
+        "kana": "にほんにいきたい。",
+        "romaji": "Nihon ni ikitai.",
+        "es": "Quiero ir a Japón."
+      },
+      {
+        "jp": "もっと話したい。",
+        "kana": "もっとはなしたい。",
+        "romaji": "motto hanashitai.",
+        "es": "Quiero hablar más."
+      }
+    ],
+    "tip": "Aprende cada verbo junto con su forma たい.",
+    "courseLevel": "A2"
+  },
+  {
+    "id": "g-009",
+    "level": "N5",
+    "title": "Forma て",
+    "subtitle": "La pieza más útil del japonés",
+    "summary": "La forma て sirve para unir acciones, pedir cosas y formar muchas estructuras.",
+    "points": [
+      "食べる → 食べて.",
+      "飲む → 飲んで.",
+      "する → して.",
+      "来る → 来て."
+    ],
+    "examples": [
+      {
+        "jp": "ちょっと待って。",
+        "kana": "ちょっとまって。",
+        "romaji": "chotto matte.",
+        "es": "Espera un momento."
+      },
+      {
+        "jp": "見てください。",
+        "kana": "みてください。",
+        "romaji": "mite kudasai.",
+        "es": "Mire, por favor."
+      }
+    ],
+    "tip": "No intentes aprender todas las reglas a la vez: memoriza verbos frecuentes.",
+    "courseLevel": "A2"
+  },
+  {
+    "id": "g-010",
+    "level": "N5",
+    "title": "〜てもいい",
+    "subtitle": "Pedir permiso",
+    "summary": "Forma て + もいい expresa permiso: «se puede / ¿puedo?»",
+    "points": [
+      "Pregunta: 〜てもいいですか.",
+      "Respuesta: はい、いいです.",
+      "No confundir con obligación."
+    ],
+    "examples": [
+      {
+        "jp": "ここに座ってもいいですか。",
+        "kana": "ここにすわってもいいですか。",
+        "romaji": "koko ni suwatte mo ii desu ka.",
+        "es": "¿Puedo sentarme aquí?"
+      }
+    ],
+    "tip": "Es una de las estructuras más útiles para viajar.",
+    "courseLevel": "A2"
+  },
+  {
+    "id": "g-011",
+    "level": "N4",
+    "title": "〜ないで",
+    "subtitle": "Pedir que no se haga algo",
+    "summary": "La forma negativa + で sirve para decir «no hagas…».",
+    "points": [
+      "行かないで = no te vayas.",
+      "心配しないで = no te preocupes.",
+      "Es directa; añade ください para ser más educado."
+    ],
+    "examples": [
+      {
+        "jp": "諦めないで。",
+        "kana": "あきらめないで。",
+        "romaji": "akiramenai de.",
+        "es": "No te rindas."
+      }
+    ],
+    "tip": "Perfecta para frases motivacionales.",
+    "courseLevel": "B1"
+  },
+  {
+    "id": "g-012",
+    "level": "N4",
+    "title": "〜すぎる",
+    "subtitle": "Decir «demasiado»",
+    "summary": "〜すぎる se añade para expresar exceso.",
+    "points": [
+      "Adjetivo い: 高い → 高すぎる.",
+      "Adjetivo な: 静か → 静かすぎる.",
+      "Verbo: 食べる → 食べすぎる."
+    ],
+    "examples": [
+      {
+        "jp": "このボスは強すぎる。",
+        "kana": "このぼすはつよすぎる。",
+        "romaji": "kono bosu wa tsuyosugiru.",
+        "es": "Este jefe es demasiado fuerte."
+      }
+    ],
+    "tip": "Muy frecuente en conversación casual.",
+    "courseLevel": "B1"
+  },
+  {
+    "id": "g-013",
+    "level": "N4",
+    "title": "〜ながら",
+    "subtitle": "Hacer dos cosas a la vez",
+    "summary": "La raíz en ます + ながら expresa acciones simultáneas.",
+    "points": [
+      "音楽を聞きながら勉強する.",
+      "La acción principal va al final.",
+      "Ambas acciones comparten sujeto."
+    ],
+    "examples": [
+      {
+        "jp": "音楽を聞きながら走ります。",
+        "kana": "おんがくをききながらはしります。",
+        "romaji": "ongaku o kikinagara hashirimasu.",
+        "es": "Corro mientras escucho música."
+      }
+    ],
+    "tip": "Ideal para hablar de rutinas.",
+    "courseLevel": "B1"
+  },
+  {
+    "id": "g-014",
+    "level": "N4",
+    "title": "〜と思う",
+    "subtitle": "Dar tu opinión",
+    "summary": "Una frase informal + と思う significa «creo que…».",
+    "points": [
+      "面白いと思う = creo que es interesante.",
+      "行くと思う = creo que irá.",
+      "En conversación se usa muchísimo."
+    ],
+    "examples": [
+      {
+        "jp": "このアニメは面白いと思う。",
+        "kana": "このあにめはおもしろいとおもう。",
+        "romaji": "kono anime wa omoshiroi to omou.",
+        "es": "Creo que este anime es interesante."
+      }
+    ],
+    "tip": "Aprende también そう思う = pienso lo mismo.",
+    "courseLevel": "B1"
+  },
+  {
+    "id": "g-015",
+    "level": "N4",
+    "title": "〜たことがある",
+    "subtitle": "Hablar de experiencias",
+    "summary": "Pasado casual + ことがある significa «haber hecho alguna vez».",
+    "points": [
+      "日本に行ったことがある.",
+      "食べたことがない = nunca lo he comido.",
+      "Muy útil para conversar."
+    ],
+    "examples": [
+      {
+        "jp": "このゲームをしたことがある。",
+        "kana": "このげーむをしたことがある。",
+        "romaji": "kono geemu o shita koto ga aru.",
+        "es": "He jugado a este juego alguna vez."
+      }
+    ],
+    "tip": "Usa ない para decir que nunca has tenido esa experiencia.",
+    "courseLevel": "B1"
+  },
+  {
+    "id": "g-016",
+    "level": "N5",
+    "title": "Partícula が",
+    "subtitle": "Marcar el sujeto o información nueva",
+    "summary": "が suele identificar quién o qué realiza la acción, especialmente cuando esa información es nueva o importante.",
+    "points": [
+      "猫がいる = hay un gato.",
+      "誰が来る？ = ¿Quién viene?",
+      "Con 好き y 分かる, が marca lo que gusta o se entiende."
+    ],
+    "examples": [
+      {
+        "jp": "日本語が好きです。",
+        "kana": "にほんごがすきです。",
+        "romaji": "nihongo ga suki desu.",
+        "es": "Me gusta el japonés."
+      },
+      {
+        "jp": "誰が来ますか。",
+        "kana": "だれがきますか。",
+        "romaji": "dare ga kimasu ka.",
+        "es": "¿Quién viene?"
+      }
+    ],
+    "tip": "は presenta el tema; が señala información concreta o nueva.",
+    "courseLevel": "A2"
+  },
+  {
+    "id": "g-017",
+    "level": "N5",
+    "title": "ある e いる",
+    "subtitle": "Decir que algo existe",
+    "summary": "ある se usa para objetos y cosas; いる para personas y animales.",
+    "points": [
+      "机がある = hay una mesa.",
+      "猫がいる = hay un gato.",
+      "Lugar + に + cosa/persona + が + ある/いる."
+    ],
+    "examples": [
+      {
+        "jp": "部屋にテレビがあります。",
+        "kana": "へやにてれびがあります。",
+        "romaji": "heya ni terebi ga arimasu.",
+        "es": "Hay una televisión en la habitación."
+      },
+      {
+        "jp": "公園に犬がいます。",
+        "kana": "こうえんにいぬがいます。",
+        "romaji": "kouen ni inu ga imasu.",
+        "es": "Hay un perro en el parque."
+      }
+    ],
+    "tip": "Pregunta: 何がありますか / 誰がいますか.",
+    "courseLevel": "A2"
+  },
+  {
+    "id": "g-018",
+    "level": "N5",
+    "title": "〜から y 〜まで",
+    "subtitle": "Desde y hasta",
+    "summary": "から marca el punto de inicio; まで marca el punto final.",
+    "points": [
+      "九時から = desde las nueve.",
+      "五時まで = hasta las cinco.",
+      "Se pueden usar juntos."
+    ],
+    "examples": [
+      {
+        "jp": "九時から五時まで働きます。",
+        "kana": "くじからごじまではたらきます。",
+        "romaji": "kuji kara goji made hatarakimasu.",
+        "es": "Trabajo de nueve a cinco."
+      }
+    ],
+    "tip": "Sirve para horas, lugares y periodos.",
+    "courseLevel": "A2"
+  },
+  {
+    "id": "g-019",
+    "level": "N5",
+    "title": "Contadores básicos",
+    "subtitle": "Contar personas y objetos",
+    "summary": "En japonés se usan contadores distintos según lo que se cuenta.",
+    "points": [
+      "人 para personas: 一人, 二人, 三人.",
+      "つ es un contador general: 一つ, 二つ, 三つ.",
+      "本 para objetos largos: botellas, lápices."
+    ],
+    "examples": [
+      {
+        "jp": "りんごを三つください。",
+        "kana": "りんごをみっつください。",
+        "romaji": "ringo o mittsu kudasai.",
+        "es": "Tres manzanas, por favor."
+      }
+    ],
+    "tip": "Empieza por つ y 人; ya ampliarás después.",
+    "courseLevel": "A2"
+  },
+  {
+    "id": "g-020",
+    "level": "N5",
+    "title": "〜ませんか",
+    "subtitle": "Invitar de forma educada",
+    "summary": "Verbo en ませんか sirve para invitar: «¿te apetece…?»",
+    "points": [
+      "一緒に行きませんか.",
+      "Más suave que una orden.",
+      "Muy útil al quedar con alguien."
+    ],
+    "examples": [
+      {
+        "jp": "一緒に映画を見ませんか。",
+        "kana": "いっしょにえいがをみませんか。",
+        "romaji": "issho ni eiga o mimasen ka.",
+        "es": "¿Te apetece ver una película conmigo?"
+      }
+    ],
+    "tip": "Respuesta natural: いいですね.",
+    "courseLevel": "A2"
+  },
+  {
+    "id": "g-021",
+    "level": "N4",
+    "title": "〜なければならない",
+    "subtitle": "Expresar obligación",
+    "summary": "Esta estructura significa «tener que hacer».",
+    "points": [
+      "行かなければならない = tengo que ir.",
+      "En conversación se abrevia: 行かなきゃ.",
+      "No confundas obligación con permiso."
+    ],
+    "examples": [
+      {
+        "jp": "もっと練習しなければならない。",
+        "kana": "もっとれんしゅうしなければならない。",
+        "romaji": "motto renshuu shinakereba naranai.",
+        "es": "Tengo que practicar más."
+      }
+    ],
+    "tip": "Primero reconoce la forma larga; luego aprende la abreviada casual.",
+    "courseLevel": "B1"
+  },
+  {
+    "id": "g-022",
+    "level": "N4",
+    "title": "〜方",
+    "subtitle": "Decir «cómo se hace»",
+    "summary": "La raíz en ます + 方 significa «manera de hacer».",
+    "points": [
+      "使います → 使い方.",
+      "読みます → 読み方.",
+      "Se puede preguntar: 使い方を教えてください."
+    ],
+    "examples": [
+      {
+        "jp": "このアプリの使い方を教えてください。",
+        "kana": "このあぷりのつかいかたをおしえてください。",
+        "romaji": "kono apuri no tsukaikata o oshiete kudasai.",
+        "es": "Enséñeme cómo se usa esta aplicación."
+      }
+    ],
+    "tip": "Es una estructura extremadamente práctica.",
+    "courseLevel": "B1"
+  },
+  {
+    "id": "g-023",
+    "level": "N4",
+    "title": "〜そう",
+    "subtitle": "Parece que…",
+    "summary": "La raíz de un adjetivo o verbo + そう expresa apariencia.",
+    "points": [
+      "おいしそう = parece rico.",
+      "雨が降りそう = parece que va a llover.",
+      "No significa rumor en esta lección."
+    ],
+    "examples": [
+      {
+        "jp": "このゲームは面白そう。",
+        "kana": "このげーむはおもしろそう。",
+        "romaji": "kono geemu wa omoshirosou.",
+        "es": "Este juego parece interesante."
+      }
+    ],
+    "tip": "Úsalo para reaccionar de forma natural.",
+    "courseLevel": "B1"
+  },
+  {
+    "id": "g-024",
+    "level": "N4",
+    "title": "〜ようになる",
+    "subtitle": "Llegar a poder o empezar a hacer",
+    "summary": "Expresa un cambio gradual de capacidad o hábito.",
+    "points": [
+      "話せるようになった = llegué a poder hablar.",
+      "毎日読むようになった = empecé a leer cada día.",
+      "Ideal para hablar de progreso."
+    ],
+    "examples": [
+      {
+        "jp": "少し日本語が話せるようになった。",
+        "kana": "すこしにほんごがはなせるようになった。",
+        "romaji": "sukoshi nihongo ga hanaseru you ni natta.",
+        "es": "He empezado a poder hablar un poco de japonés."
+      }
+    ],
+    "tip": "Perfecta para describir tu evolución.",
+    "courseLevel": "B1"
+  },
+  {
+    "id": "g-025",
+    "level": "N4",
+    "title": "〜てみる",
+    "subtitle": "Probar a hacer algo",
+    "summary": "Forma て + みる significa intentar o probar una acción.",
+    "points": [
+      "食べてみる = probar a comer.",
+      "使ってみる = probar a usar.",
+      "Muy frecuente en conversación."
+    ],
+    "examples": [
+      {
+        "jp": "このゲームをやってみたい。",
+        "kana": "このげーむをやってみたい。",
+        "romaji": "kono geemu o yatte mitai.",
+        "es": "Quiero probar este juego."
+      }
+    ],
+    "tip": "Combínalo con たい para decir «quiero probar a…».",
+    "courseLevel": "B1"
+  }
+]

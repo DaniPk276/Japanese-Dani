@@ -1,0 +1,150 @@
+[
+  {
+    "id": "a1-1",
+    "level": "A1",
+    "title": "Primer contacto",
+    "icon": "🌅",
+    "categories": [
+      "A1 · Primeros pasos",
+      "Saludos"
+    ],
+    "goal": 10
+  },
+  {
+    "id": "a1-2",
+    "level": "A1",
+    "title": "Números y colores",
+    "icon": "🎨",
+    "categories": [
+      "Nivel 1 · Números",
+      "Nivel 1 · Colores"
+    ],
+    "goal": 12
+  },
+  {
+    "id": "a1-3",
+    "level": "A1",
+    "title": "Familia y personas",
+    "icon": "👥",
+    "categories": [
+      "Nivel 1 · Familia"
+    ],
+    "goal": 12
+  },
+  {
+    "id": "a1-4",
+    "level": "A1",
+    "title": "Casa y vida diaria",
+    "icon": "🏠",
+    "categories": [
+      "Vida diaria",
+      "Nivel 1 · Tiempo"
+    ],
+    "goal": 15
+  },
+  {
+    "id": "a1-5",
+    "level": "A1",
+    "title": "Comida y supervivencia",
+    "icon": "🍜",
+    "categories": [
+      "Comida",
+      "Compras",
+      "Transporte"
+    ],
+    "goal": 15
+  },
+  {
+    "id": "a2-1",
+    "level": "A2",
+    "title": "Verbos esenciales",
+    "icon": "⚔️",
+    "categories": [
+      "Verbos"
+    ],
+    "goal": 18
+  },
+  {
+    "id": "a2-2",
+    "level": "A2",
+    "title": "Adjetivos y descripción",
+    "icon": "✨",
+    "categories": [
+      "Adjetivos",
+      "Emociones"
+    ],
+    "goal": 18
+  },
+  {
+    "id": "a2-3",
+    "level": "A2",
+    "title": "Rutinas y planes",
+    "icon": "📅",
+    "categories": [
+      "Vida diaria",
+      "Preguntas básicas"
+    ],
+    "goal": 18
+  },
+  {
+    "id": "a2-4",
+    "level": "A2",
+    "title": "Amigos y conversación",
+    "icon": "💬",
+    "categories": [
+      "Amigos",
+      "Conversación",
+      "Conversación real"
+    ],
+    "goal": 18
+  },
+  {
+    "id": "a2-5",
+    "level": "A2",
+    "title": "Anime y videojuegos",
+    "icon": "🎮",
+    "categories": [
+      "Anime y juegos"
+    ],
+    "goal": 18
+  },
+  {
+    "id": "b1-1",
+    "level": "B1",
+    "title": "Motivación ninja",
+    "icon": "🔥",
+    "categories": [
+      "Motivación"
+    ],
+    "goal": 20
+  },
+  {
+    "id": "b1-2",
+    "level": "B1",
+    "title": "Deporte y disciplina",
+    "icon": "🏋️",
+    "categories": [
+      "Deporte"
+    ],
+    "goal": 20
+  },
+  {
+    "id": "b1-3",
+    "level": "B1",
+    "title": "Conversación natural",
+    "icon": "🗣️",
+    "categories": [
+      "Conversación real",
+      "Producción verbal"
+    ],
+    "goal": 20
+  },
+  {
+    "id": "b2-1",
+    "level": "B2",
+    "title": "Dominio avanzado",
+    "icon": "🥷",
+    "categories": [],
+    "goal": 25
+  }
+]
